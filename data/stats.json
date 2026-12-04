@@ -2,13 +2,13 @@
   "user": "LittleDevHo",
   "updated": "2026-12-04",
   "year": 2026,
-  "lastYear": 8200,
-  "thisYear": 8096,
+  "lastYear": 8224,
+  "thisYear": 8108,
   "prevYear": 422,
-  "multiple": 19.18483412322275,
+  "multiple": 19.213270142180093,
   "activeDays": 289,
   "windowDays": 365,
-  "perActiveDay": 28.37370242214533,
+  "perActiveDay": 28.45674740484429,
   "bestDay": {
     "date": "2026-04-28",
     "n": 174
@@ -418,7 +418,7 @@
     },
     {
       "start": "2026-11-29",
-      "n": 230
+      "n": 242
     }
   ]
 }
