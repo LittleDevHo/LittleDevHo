@@ -46,5 +46,5 @@ TIPS-selected (2023) · CES 2024 exhibitor · Runner-up, Global Generative AI Ha
 - back AI-native teams building from Korea for the world.
 
 <!-- stats:start -->
-<sub>8,530 contributions in the last 12 months · 295 active days · ~29 per active day · updated Dec 11, 2026<br>This page redraws itself every morning (KST) from my public contribution graph. No dependencies, no third-party widgets: <a href="./scripts/build.mjs">scripts/build.mjs</a>.</sub>
+<sub>8,530 contributions in the last 12 months · 295 active days · ~29 per active day · updated Dec 12, 2026<br>This page redraws itself every morning (KST) from my public contribution graph. No dependencies, no third-party widgets: <a href="./scripts/build.mjs">scripts/build.mjs</a>.</sub>
 <!-- stats:end -->
