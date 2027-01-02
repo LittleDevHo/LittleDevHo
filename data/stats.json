@@ -1,14 +1,14 @@
 {
   "user": "LittleDevHo",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "year": 2027,
-  "lastYear": 9343,
-  "thisYear": 10,
+  "lastYear": 9350,
+  "thisYear": 17,
   "prevYear": 9315,
-  "multiple": 0.0010735373054213634,
-  "activeDays": 304,
+  "multiple": 0.0018250134192163178,
+  "activeDays": 303,
   "windowDays": 365,
-  "perActiveDay": 30.73355263157895,
+  "perActiveDay": 30.858085808580856,
   "bestDay": {
     "date": "2026-04-28",
     "n": 174
@@ -226,7 +226,7 @@
     },
     {
       "start": "2026-12-27",
-      "n": 301
+      "n": 308
     }
   ]
 }
